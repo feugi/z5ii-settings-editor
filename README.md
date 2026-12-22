@@ -4,10 +4,12 @@ A free, single-page editor for the Nikon Z5 II settings file (`NCSET016.BIN`).
 
 The camera's **Save/load menu settings** writes this file to the memory card. Open it in the editor, change button roles, i menu items, photo and video menu settings and more on your computer or phone, then save it back to the card and load it in the camera.
 
+**Open the editor: https://feugi.github.io/z5ii-settings-editor/**
+
 ## How to use
 
 1. On the camera, use **Save/load menu settings → Save menu settings** to write `NCSET016.BIN` to the card.
-2. Open `z5ii-settings-editor.html` in a web browser and load the file from the card.
+2. Open the editor (link above, or download `z5ii-settings-editor.html` and open it in a web browser) and load the file from the card.
 3. Make your changes and save. Keep the name `NCSET016.BIN`.
 4. Put the file back on the card where the camera saved it, then use **Load menu settings** on the camera.
 
