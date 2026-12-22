@@ -1,0 +1,7 @@
+# Only the public files are under version control. Everything else in this
+# folder (camera saves, sheets, photos, notes, mockups) is ignored.
+/*
+!/.gitignore
+!/z5ii-settings-editor.html
+!/README.md
+!/LICENSE
