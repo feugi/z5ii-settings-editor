@@ -21,10 +21,6 @@ Everything runs in your browser. Nothing is uploaded anywhere.
 
 Tested with firmware 01.20.
 
-## Support
-
-The editor is free. If it saves you time, you can [buy me a coffee](https://buymeacoffee.com/feugi).
-
 ## Disclaimer
 
 Provided as is, without warranty of any kind. Use it at your own risk. Not affiliated with or endorsed by Nikon. Nikon and Z5 II are trademarks of Nikon Corporation.
