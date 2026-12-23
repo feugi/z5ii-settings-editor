@@ -6,6 +6,8 @@ The camera's **Save/load menu settings** writes this file to the memory card. Op
 
 **Open the editor: https://feugi.github.io/z5ii-settings-editor/**
 
+https://github.com/user-attachments/assets/dc271e16-902c-4618-a87d-d77e64a28073
+
 ## How to use
 
 1. On the camera, use **Save/load menu settings → Save menu settings** to write `NCSET016.BIN` to the card.
